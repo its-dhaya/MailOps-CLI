@@ -1,6 +1,6 @@
-.env
 token.json
 client_secret.json
 credentials.json
 tokens/
 node_modules/
+config.bat
